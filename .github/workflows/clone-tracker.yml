@@ -13,7 +13,7 @@ jobs:
       contents: write
 
     steps:
-      - name: Checkout code
+      - name: Checkout main repository
         uses: actions/checkout@v4
 
       - name: Check token
@@ -26,11 +26,37 @@ jobs:
             echo "has_token=true" >> $GITHUB_OUTPUT
           fi
 
+      - name: Prepare github-repo-stats branch
+        if: steps.check-token.outputs.has_token == 'true'
+        env:
+          REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          if git ls-remote --exit-code --heads "$REPO_URL" github-repo-stats >/dev/null 2>&1; then
+            git clone --single-branch --branch github-repo-stats "$REPO_URL" stats-repo
+          else
+            mkdir -p stats-repo
+            git -C stats-repo init -b github-repo-stats
+            git -C stats-repo remote add origin "$REPO_URL"
+          fi
+          git -C stats-repo config user.name "github-actions[bot]"
+          git -C stats-repo config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
       - name: Fetch and aggregate repository stats
         if: steps.check-token.outputs.has_token == 'true'
-        uses: jgehrcke/github-repo-stats@v1.4.2
-        with:
-          # A Personal Access Token (PAT) with 'repo' scope is required 
-          # because the default GITHUB_TOKEN cannot access traffic API data.
-          repository: ${{ github.repository }}
-          ghtoken: ${{ secrets.STATS_TOKEN }}
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          STATS_OUT_DIR: stats-repo
+        run: node .github/scripts/collect-stats.js
+
+      - name: Commit and push updated stats
+        if: steps.check-token.outputs.has_token == 'true'
+        run: |
+          cd stats-repo
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No traffic stats changes to commit."
+          else
+            git commit -m "chore(stats): update repository traffic stats"
+            git push -u origin github-repo-stats
+          fi

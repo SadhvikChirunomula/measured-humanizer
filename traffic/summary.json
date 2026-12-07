@@ -1,0 +1,198 @@
+{
+  "repository": "SadhvikChirunomula/measured-humanizer",
+  "meta": {
+    "stars": 5,
+    "forks": 1,
+    "open_issues": 0,
+    "updated_at": "2026-12-07T13:20:01.677Z"
+  },
+  "referrers": [
+    {
+      "referrer": "reddit.com",
+      "count": 23,
+      "uniques": 21
+    },
+    {
+      "referrer": "github.com",
+      "count": 5,
+      "uniques": 5
+    },
+    {
+      "referrer": "search.brave.com",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "Google",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "referrer": "sadhvikchirunomula.github.io",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer",
+      "title": "Overview",
+      "count": 95,
+      "uniques": 41
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
+      "title": "/graphs/traffic",
+      "count": 7,
+      "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tree/main",
+      "title": "/tree/main",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/releases/tag/v1.0.0",
+      "title": "/releases/tag/v1.0.0",
+      "count": 4,
+      "uniques": 2
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/releases/edit/v1.0.0",
+      "title": "/releases/edit/v1.0.0",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/skills/measured-humanizer/reference/calibration.md",
+      "title": "/blob/main/skills/measured-humanizer/reference/calibration.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tree/main/.github",
+      "title": "/tree/main/.github",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tree/main/skills/measured-humanizer",
+      "title": "/tree/main/skills/measured-humanizer",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/commits",
+      "title": "/commits",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/releases/new",
+      "title": "/releases/new",
+      "count": 2,
+      "uniques": 1
+    }
+  ],
+  "recent_days": [
+    {
+      "date": "2026-11-23",
+      "views_total": 37,
+      "views_unique": 6,
+      "clones_total": 68,
+      "clones_unique": 24
+    },
+    {
+      "date": "2026-11-24",
+      "views_total": 5,
+      "views_unique": 4,
+      "clones_total": 27,
+      "clones_unique": 16
+    },
+    {
+      "date": "2026-11-25",
+      "views_total": 6,
+      "views_unique": 3,
+      "clones_total": 11,
+      "clones_unique": 8
+    },
+    {
+      "date": "2026-11-26",
+      "views_total": 8,
+      "views_unique": 4,
+      "clones_total": 4,
+      "clones_unique": 4
+    },
+    {
+      "date": "2026-11-27",
+      "views_total": 10,
+      "views_unique": 3,
+      "clones_total": 75,
+      "clones_unique": 23
+    },
+    {
+      "date": "2026-11-28",
+      "views_total": 8,
+      "views_unique": 3,
+      "clones_total": 5,
+      "clones_unique": 4
+    },
+    {
+      "date": "2026-11-29",
+      "views_total": 13,
+      "views_unique": 8,
+      "clones_total": 51,
+      "clones_unique": 30
+    },
+    {
+      "date": "2026-11-30",
+      "views_total": 10,
+      "views_unique": 5,
+      "clones_total": 12,
+      "clones_unique": 8
+    },
+    {
+      "date": "2026-12-01",
+      "views_total": 8,
+      "views_unique": 5,
+      "clones_total": 11,
+      "clones_unique": 10
+    },
+    {
+      "date": "2026-12-02",
+      "views_total": 18,
+      "views_unique": 7,
+      "clones_total": 15,
+      "clones_unique": 11
+    },
+    {
+      "date": "2026-12-03",
+      "views_total": 10,
+      "views_unique": 2,
+      "clones_total": 4,
+      "clones_unique": 4
+    },
+    {
+      "date": "2026-12-04",
+      "views_total": 3,
+      "views_unique": 3,
+      "clones_total": 3,
+      "clones_unique": 3
+    },
+    {
+      "date": "2026-12-05",
+      "views_total": 2,
+      "views_unique": 1,
+      "clones_total": 5,
+      "clones_unique": 5
+    },
+    {
+      "date": "2026-12-06",
+      "views_total": 5,
+      "views_unique": 3,
+      "clones_total": 9,
+      "clones_unique": 5
+    }
+  ]
+}

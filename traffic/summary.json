@@ -4,17 +4,17 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-08T10:17:48.192Z"
+    "updated_at": "2026-12-09T10:20:46.505Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 27,
-      "uniques": 25
+      "count": 25,
+      "uniques": 23
     },
     {
       "referrer": "github.com",
-      "count": 4,
+      "count": 5,
       "uniques": 4
     },
     {
@@ -33,12 +33,18 @@
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
       "count": 86,
-      "uniques": 42
+      "uniques": 40
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
       "title": "/graphs/traffic",
       "count": 5,
+      "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/pulse",
+      "title": "/pulse",
+      "count": 4,
       "uniques": 1
     },
     {
@@ -52,12 +58,6 @@
       "title": "/releases/tag/v1.0.0",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/pulse",
-      "title": "/pulse",
-      "count": 3,
-      "uniques": 1
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/commits",
@@ -91,13 +91,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-11-24",
-      "views_total": 5,
-      "views_unique": 4,
-      "clones_total": 27,
-      "clones_unique": 16
-    },
     {
       "date": "2026-11-25",
       "views_total": 6,
@@ -188,6 +181,13 @@
       "views_unique": 6,
       "clones_total": 23,
       "clones_unique": 12
+    },
+    {
+      "date": "2026-12-08",
+      "views_total": 8,
+      "views_unique": 4,
+      "clones_total": 26,
+      "clones_unique": 18
     }
   ]
 }

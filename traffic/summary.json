@@ -4,18 +4,18 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-13T12:20:57.449Z"
+    "updated_at": "2026-12-14T13:06:28.558Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 23,
-      "uniques": 21
+      "count": 24,
+      "uniques": 20
     },
     {
       "referrer": "github.com",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "search.brave.com",
@@ -32,8 +32,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 74,
-      "uniques": 34
+      "count": 73,
+      "uniques": 32
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
@@ -50,24 +50,12 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer/tree/main",
       "title": "/tree/main",
-      "count": 2,
+      "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/commits",
-      "title": "/commits",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/releases/tag/v1.0.0",
       "title": "/releases/tag/v1.0.0",
-      "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/tree/main/extensions",
-      "title": "/tree/main/extensions",
       "count": 2,
       "uniques": 1
     },
@@ -88,23 +76,21 @@
       "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/docs/calibration.svg",
+      "title": "/blob/main/docs/calibration.svg",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/install.sh",
+      "title": "/blob/main/install.sh",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-11-28",
-      "views_total": 8,
-      "views_unique": 3,
-      "clones_total": 5,
-      "clones_unique": 4
-    },
-    {
-      "date": "2026-11-29",
-      "views_total": 13,
-      "views_unique": 8,
-      "clones_total": 51,
-      "clones_unique": 30
-    },
     {
       "date": "2026-11-30",
       "views_total": 10,
@@ -188,6 +174,20 @@
       "views_unique": 0,
       "clones_total": 21,
       "clones_unique": 11
+    },
+    {
+      "date": "2026-12-12",
+      "views_total": 6,
+      "views_unique": 2,
+      "clones_total": 17,
+      "clones_unique": 12
+    },
+    {
+      "date": "2026-12-13",
+      "views_total": 14,
+      "views_unique": 4,
+      "clones_total": 15,
+      "clones_unique": 14
     }
   ]
 }

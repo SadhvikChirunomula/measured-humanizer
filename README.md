@@ -1,18 +1,19 @@
 ## GitHub Repository Traffic Stats: `SadhvikChirunomula/measured-humanizer`
 
-Updated: 2026-12-18T04:32:36.569Z
+Updated: 2026-12-19T04:26:08.094Z
 
 | Metric | Value |
 | :--- | :---: |
 | **Stars** | 5 |
 | **Forks** | 1 |
-| **Cumulative Views (Recorded)** | 206 (86 unique daily sum) |
-| **Cumulative Clones (Recorded)** | 464 (272 unique daily sum) |
+| **Cumulative Views (Recorded)** | 209 (89 unique daily sum) |
+| **Cumulative Clones (Recorded)** | 466 (274 unique daily sum) |
 
 ### Recent 14-Day Traffic
 
 | Date (UTC) | Views | Unique Views | Clones | Unique Clones |
 | :--- | :---: | :---: | :---: | :---: |
+| 2026-12-17 | 3 | 3 | 2 | 2 |
 | 2026-12-16 | 1 | 1 | 6 | 6 |
 | 2026-12-15 | 3 | 3 | 10 | 10 |
 | 2026-12-14 | 10 | 6 | 31 | 21 |
@@ -26,22 +27,20 @@ Updated: 2026-12-18T04:32:36.569Z
 | 2026-12-06 | 5 | 3 | 9 | 5 |
 | 2026-12-05 | 2 | 1 | 5 | 5 |
 | 2026-12-04 | 3 | 3 | 3 | 3 |
-| 2026-12-03 | 10 | 2 | 4 | 4 |
 
 ### Top Referrers (14 Days)
 
 | Source | Count | Uniques |
 | :--- | :---: | :---: |
-| `reddit.com` | 23 | 19 |
-| `search.brave.com` | 2 | 1 |
-| `Google` | 1 | 1 |
+| `reddit.com` | 25 | 21 |
+| `Google` | 2 | 2 |
 | `github.com` | 1 | 1 |
 
 ### Top Paths (14 Days)
 
 | Path | Views | Uniques |
 | :--- | :---: | :---: |
-| `/SadhvikChirunomula/measured-humanizer` | 58 | 30 |
+| `/SadhvikChirunomula/measured-humanizer` | 51 | 32 |
 | `/SadhvikChirunomula/measured-humanizer/pulse` | 3 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/graphs/traffic` | 2 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/releases/tag/v1.0.0` | 2 | 1 |

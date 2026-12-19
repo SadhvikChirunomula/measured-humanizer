@@ -4,23 +4,18 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-18T04:32:35.384Z"
+    "updated_at": "2026-12-19T04:26:07.062Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 23,
-      "uniques": 19
-    },
-    {
-      "referrer": "search.brave.com",
-      "count": 2,
-      "uniques": 1
+      "count": 25,
+      "uniques": 21
     },
     {
       "referrer": "Google",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "github.com",
@@ -32,8 +27,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 58,
-      "uniques": 30
+      "count": 51,
+      "uniques": 32
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/pulse",
@@ -91,13 +86,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-03",
-      "views_total": 10,
-      "views_unique": 2,
-      "clones_total": 4,
-      "clones_unique": 4
-    },
     {
       "date": "2026-12-04",
       "views_total": 3,
@@ -188,6 +176,13 @@
       "views_unique": 1,
       "clones_total": 6,
       "clones_unique": 6
+    },
+    {
+      "date": "2026-12-17",
+      "views_total": 3,
+      "views_unique": 3,
+      "clones_total": 2,
+      "clones_unique": 2
     }
   ]
 }

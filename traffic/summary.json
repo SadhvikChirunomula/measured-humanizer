@@ -4,7 +4,7 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-19T04:26:07.062Z"
+    "updated_at": "2026-12-20T04:09:00.878Z"
   },
   "referrers": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "referrer": "Google",
-      "count": 2,
+      "count": 3,
       "uniques": 2
     },
     {
@@ -27,14 +27,26 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 51,
-      "uniques": 32
+      "count": 50,
+      "uniques": 31
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/pulse",
       "title": "/pulse",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
+      "title": "/commits/main",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tree/main/models",
+      "title": "/tree/main/models",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
@@ -71,28 +83,9 @@
       "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/docs/calibration.svg",
-      "title": "/blob/main/docs/calibration.svg",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/install.sh",
-      "title": "/blob/main/install.sh",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-04",
-      "views_total": 3,
-      "views_unique": 3,
-      "clones_total": 3,
-      "clones_unique": 3
-    },
     {
       "date": "2026-12-05",
       "views_total": 2,
@@ -183,6 +176,13 @@
       "views_unique": 3,
       "clones_total": 2,
       "clones_unique": 2
+    },
+    {
+      "date": "2026-12-18",
+      "views_total": 4,
+      "views_unique": 2,
+      "clones_total": 6,
+      "clones_unique": 5
     }
   ]
 }

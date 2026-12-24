@@ -4,7 +4,7 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-23T05:17:46.625Z"
+    "updated_at": "2026-12-24T05:23:31.176Z"
   },
   "referrers": [
     {
@@ -21,19 +21,14 @@
       "referrer": "chatgpt.com",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "paths": [
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 46,
-      "uniques": 28
+      "count": 38,
+      "uniques": 26
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
@@ -51,12 +46,6 @@
       "path": "/SadhvikChirunomula/measured-humanizer/tree/main",
       "title": "/tree/main",
       "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 1,
       "uniques": 1
     },
     {
@@ -88,23 +77,15 @@
       "title": "/pulse",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tags",
+      "title": "/tags",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-08",
-      "views_total": 8,
-      "views_unique": 4,
-      "clones_total": 26,
-      "clones_unique": 18
-    },
-    {
-      "date": "2026-12-09",
-      "views_total": 4,
-      "views_unique": 2,
-      "clones_total": 9,
-      "clones_unique": 9
-    },
     {
       "date": "2026-12-10",
       "views_total": 1,
@@ -188,6 +169,20 @@
       "views_unique": 2,
       "clones_total": 10,
       "clones_unique": 8
+    },
+    {
+      "date": "2026-12-22",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 23,
+      "clones_unique": 12
+    },
+    {
+      "date": "2026-12-23",
+      "views_total": 3,
+      "views_unique": 1,
+      "clones_total": 19,
+      "clones_unique": 13
     }
   ]
 }

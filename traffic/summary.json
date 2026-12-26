@@ -4,13 +4,13 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-25T05:06:17.631Z"
+    "updated_at": "2026-12-26T05:04:39.998Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 21,
-      "uniques": 16
+      "count": 20,
+      "uniques": 15
     },
     {
       "referrer": "Google",
@@ -27,8 +27,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 38,
-      "uniques": 26
+      "count": 37,
+      "uniques": 25
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
@@ -86,13 +86,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-10",
-      "views_total": 1,
-      "views_unique": 1,
-      "clones_total": 6,
-      "clones_unique": 4
-    },
     {
       "date": "2026-12-11",
       "views_total": 0,
@@ -183,6 +176,13 @@
       "views_unique": 1,
       "clones_total": 19,
       "clones_unique": 13
+    },
+    {
+      "date": "2026-12-24",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 6,
+      "clones_unique": 5
     }
   ]
 }

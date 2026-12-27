@@ -4,7 +4,7 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-26T05:04:39.998Z"
+    "updated_at": "2026-12-27T04:52:34.516Z"
   },
   "referrers": [
     {
@@ -86,13 +86,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-11",
-      "views_total": 0,
-      "views_unique": 0,
-      "clones_total": 21,
-      "clones_unique": 11
-    },
     {
       "date": "2026-12-12",
       "views_total": 6,
@@ -183,6 +176,13 @@
       "views_unique": 0,
       "clones_total": 6,
       "clones_unique": 5
+    },
+    {
+      "date": "2026-12-25",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 34,
+      "clones_unique": 20
     }
   ]
 }

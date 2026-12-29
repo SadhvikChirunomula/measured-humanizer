@@ -4,13 +4,13 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-28T05:21:10.118Z"
+    "updated_at": "2026-12-29T06:25:10.271Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 21,
-      "uniques": 16
+      "count": 14,
+      "uniques": 13
     },
     {
       "referrer": "Google",
@@ -27,8 +27,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 32,
-      "uniques": 24
+      "count": 23,
+      "uniques": 21
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
@@ -40,18 +40,6 @@
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
       "title": "/graphs/traffic",
       "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/tree/main",
-      "title": "/tree/main",
-      "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/install.sh",
-      "title": "/blob/main/install.sh",
-      "count": 1,
       "uniques": 1
     },
     {
@@ -83,16 +71,15 @@
       "title": "/tags",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/SadhvikChirunomula/measured-humanizer/tree/main/models",
+      "title": "/tree/main/models",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-13",
-      "views_total": 14,
-      "views_unique": 4,
-      "clones_total": 15,
-      "clones_unique": 14
-    },
     {
       "date": "2026-12-14",
       "views_total": 10,
@@ -183,6 +170,13 @@
       "views_unique": 1,
       "clones_total": 71,
       "clones_unique": 11
+    },
+    {
+      "date": "2026-12-27",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 27,
+      "clones_unique": 17
     }
   ]
 }

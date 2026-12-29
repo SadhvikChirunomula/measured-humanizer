@@ -1,18 +1,19 @@
 ## GitHub Repository Traffic Stats: `SadhvikChirunomula/measured-humanizer`
 
-Updated: 2026-12-28T05:21:11.300Z
+Updated: 2026-12-29T06:25:11.058Z
 
 | Metric | Value |
 | :--- | :---: |
 | **Stars** | 5 |
 | **Forks** | 1 |
 | **Cumulative Views (Recorded)** | 226 (99 unique daily sum) |
-| **Cumulative Clones (Recorded)** | 659 (367 unique daily sum) |
+| **Cumulative Clones (Recorded)** | 686 (384 unique daily sum) |
 
 ### Recent 14-Day Traffic
 
 | Date (UTC) | Views | Unique Views | Clones | Unique Clones |
 | :--- | :---: | :---: | :---: | :---: |
+| 2026-12-27 | 0 | 0 | 27 | 17 |
 | 2026-12-26 | 1 | 1 | 71 | 11 |
 | 2026-12-25 | 0 | 0 | 34 | 20 |
 | 2026-12-24 | 0 | 0 | 6 | 5 |
@@ -26,13 +27,12 @@ Updated: 2026-12-28T05:21:11.300Z
 | 2026-12-16 | 1 | 1 | 6 | 6 |
 | 2026-12-15 | 3 | 3 | 10 | 10 |
 | 2026-12-14 | 10 | 6 | 31 | 21 |
-| 2026-12-13 | 14 | 4 | 15 | 14 |
 
 ### Top Referrers (14 Days)
 
 | Source | Count | Uniques |
 | :--- | :---: | :---: |
-| `reddit.com` | 21 | 16 |
+| `reddit.com` | 14 | 13 |
 | `Google` | 3 | 2 |
 | `chatgpt.com` | 1 | 1 |
 
@@ -40,14 +40,13 @@ Updated: 2026-12-28T05:21:11.300Z
 
 | Path | Views | Uniques |
 | :--- | :---: | :---: |
-| `/SadhvikChirunomula/measured-humanizer` | 32 | 24 |
+| `/SadhvikChirunomula/measured-humanizer` | 23 | 21 |
 | `/SadhvikChirunomula/measured-humanizer/commits/main` | 2 | 2 |
 | `/SadhvikChirunomula/measured-humanizer/graphs/traffic` | 2 | 1 |
-| `/SadhvikChirunomula/measured-humanizer/tree/main` | 2 | 1 |
-| `/SadhvikChirunomula/measured-humanizer/blob/main/install.sh` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/blob/main/skills/measured-humanizer/SKILL.md` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/blob/main/test` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/commit/0ecd2179a5fb55c2219d14e3bba53fe0a898086f` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/pulse` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/tags` | 1 | 1 |
+| `/SadhvikChirunomula/measured-humanizer/tree/main/models` | 1 | 1 |
 

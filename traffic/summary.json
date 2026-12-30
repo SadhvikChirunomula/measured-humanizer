@@ -4,13 +4,13 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-29T06:25:10.271Z"
+    "updated_at": "2026-12-30T05:30:50.009Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 14,
-      "uniques": 13
+      "count": 9,
+      "uniques": 8
     },
     {
       "referrer": "Google",
@@ -21,31 +21,24 @@
       "referrer": "chatgpt.com",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "paths": [
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 23,
-      "uniques": 21
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
-      "title": "/commits/main",
-      "count": 2,
-      "uniques": 2
+      "count": 18,
+      "uniques": 15
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
       "title": "/graphs/traffic",
-      "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/blob/main/skills/measured-humanizer/SKILL.md",
-      "title": "/blob/main/skills/measured-humanizer/SKILL.md",
-      "count": 1,
+      "count": 3,
       "uniques": 1
     },
     {
@@ -55,20 +48,14 @@
       "uniques": 1
     },
     {
-      "path": "/SadhvikChirunomula/measured-humanizer/commit/0ecd2179a5fb55c2219d14e3bba53fe0a898086f",
-      "title": "/commit/0ecd2179a5fb55c2219d14e3bba53fe0a898086f",
+      "path": "/SadhvikChirunomula/measured-humanizer/commits/main",
+      "title": "/commits/main",
       "count": 1,
       "uniques": 1
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/pulse",
       "title": "/pulse",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/SadhvikChirunomula/measured-humanizer/tags",
-      "title": "/tags",
       "count": 1,
       "uniques": 1
     },
@@ -80,13 +67,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-14",
-      "views_total": 10,
-      "views_unique": 6,
-      "clones_total": 31,
-      "clones_unique": 21
-    },
     {
       "date": "2026-12-15",
       "views_total": 3,
@@ -177,6 +157,13 @@
       "views_unique": 0,
       "clones_total": 27,
       "clones_unique": 17
+    },
+    {
+      "date": "2026-12-28",
+      "views_total": 2,
+      "views_unique": 1,
+      "clones_total": 6,
+      "clones_unique": 6
     }
   ]
 }

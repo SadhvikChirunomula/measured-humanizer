@@ -1,18 +1,19 @@
 ## GitHub Repository Traffic Stats: `SadhvikChirunomula/measured-humanizer`
 
-Updated: 2026-12-29T06:25:11.058Z
+Updated: 2026-12-30T05:30:50.929Z
 
 | Metric | Value |
 | :--- | :---: |
 | **Stars** | 5 |
 | **Forks** | 1 |
-| **Cumulative Views (Recorded)** | 226 (99 unique daily sum) |
-| **Cumulative Clones (Recorded)** | 686 (384 unique daily sum) |
+| **Cumulative Views (Recorded)** | 228 (100 unique daily sum) |
+| **Cumulative Clones (Recorded)** | 692 (390 unique daily sum) |
 
 ### Recent 14-Day Traffic
 
 | Date (UTC) | Views | Unique Views | Clones | Unique Clones |
 | :--- | :---: | :---: | :---: | :---: |
+| 2026-12-28 | 2 | 1 | 6 | 6 |
 | 2026-12-27 | 0 | 0 | 27 | 17 |
 | 2026-12-26 | 1 | 1 | 71 | 11 |
 | 2026-12-25 | 0 | 0 | 34 | 20 |
@@ -26,27 +27,24 @@ Updated: 2026-12-29T06:25:11.058Z
 | 2026-12-17 | 3 | 3 | 2 | 2 |
 | 2026-12-16 | 1 | 1 | 6 | 6 |
 | 2026-12-15 | 3 | 3 | 10 | 10 |
-| 2026-12-14 | 10 | 6 | 31 | 21 |
 
 ### Top Referrers (14 Days)
 
 | Source | Count | Uniques |
 | :--- | :---: | :---: |
-| `reddit.com` | 14 | 13 |
+| `reddit.com` | 9 | 8 |
 | `Google` | 3 | 2 |
 | `chatgpt.com` | 1 | 1 |
+| `github.com` | 1 | 1 |
 
 ### Top Paths (14 Days)
 
 | Path | Views | Uniques |
 | :--- | :---: | :---: |
-| `/SadhvikChirunomula/measured-humanizer` | 23 | 21 |
-| `/SadhvikChirunomula/measured-humanizer/commits/main` | 2 | 2 |
-| `/SadhvikChirunomula/measured-humanizer/graphs/traffic` | 2 | 1 |
-| `/SadhvikChirunomula/measured-humanizer/blob/main/skills/measured-humanizer/SKILL.md` | 1 | 1 |
+| `/SadhvikChirunomula/measured-humanizer` | 18 | 15 |
+| `/SadhvikChirunomula/measured-humanizer/graphs/traffic` | 3 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/blob/main/test` | 1 | 1 |
-| `/SadhvikChirunomula/measured-humanizer/commit/0ecd2179a5fb55c2219d14e3bba53fe0a898086f` | 1 | 1 |
+| `/SadhvikChirunomula/measured-humanizer/commits/main` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/pulse` | 1 | 1 |
-| `/SadhvikChirunomula/measured-humanizer/tags` | 1 | 1 |
 | `/SadhvikChirunomula/measured-humanizer/tree/main/models` | 1 | 1 |
 

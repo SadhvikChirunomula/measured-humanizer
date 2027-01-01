@@ -4,7 +4,7 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2026-12-31T05:33:20.049Z"
+    "updated_at": "2027-01-01T05:53:24.154Z"
   },
   "referrers": [
     {
@@ -32,8 +32,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 15,
-      "uniques": 12
+      "count": 14,
+      "uniques": 11
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
@@ -67,13 +67,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-16",
-      "views_total": 1,
-      "views_unique": 1,
-      "clones_total": 6,
-      "clones_unique": 6
-    },
     {
       "date": "2026-12-17",
       "views_total": 3,
@@ -164,6 +157,13 @@
       "views_unique": 0,
       "clones_total": 6,
       "clones_unique": 4
+    },
+    {
+      "date": "2026-12-30",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 5,
+      "clones_unique": 5
     }
   ]
 }

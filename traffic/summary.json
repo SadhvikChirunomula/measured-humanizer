@@ -4,17 +4,17 @@
     "stars": 5,
     "forks": 1,
     "open_issues": 0,
-    "updated_at": "2027-01-01T05:53:24.154Z"
+    "updated_at": "2027-01-02T05:21:54.412Z"
   },
   "referrers": [
     {
       "referrer": "reddit.com",
-      "count": 7,
-      "uniques": 6
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "Google",
-      "count": 3,
+      "count": 2,
       "uniques": 2
     },
     {
@@ -32,8 +32,8 @@
     {
       "path": "/SadhvikChirunomula/measured-humanizer",
       "title": "Overview",
-      "count": 14,
-      "uniques": 11
+      "count": 11,
+      "uniques": 9
     },
     {
       "path": "/SadhvikChirunomula/measured-humanizer/graphs/traffic",
@@ -67,13 +67,6 @@
     }
   ],
   "recent_days": [
-    {
-      "date": "2026-12-17",
-      "views_total": 3,
-      "views_unique": 3,
-      "clones_total": 2,
-      "clones_unique": 2
-    },
     {
       "date": "2026-12-18",
       "views_total": 4,
@@ -164,6 +157,13 @@
       "views_unique": 0,
       "clones_total": 5,
       "clones_unique": 5
+    },
+    {
+      "date": "2026-12-31",
+      "views_total": 0,
+      "views_unique": 0,
+      "clones_total": 17,
+      "clones_unique": 12
     }
   ]
 }
